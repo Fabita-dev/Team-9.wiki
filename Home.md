@@ -18,10 +18,11 @@ Content
 
 Sprint 1
 
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Spring retrospective
+* Sprint planning
+* Scrum
+* Sprint demo - video and apk (or equivalent)
+* Spring retrospective
+
 Sprint 2
 
 Sprint planning
