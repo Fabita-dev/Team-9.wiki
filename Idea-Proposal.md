@@ -11,11 +11,10 @@
 
 **Le **persona numéro 1:****
 
-![Etudiant](https://drive.google.com/open?id=1e5keGa2vjeFzMwxj2IyFOfRL5cejl0XX)
+
 
 **Le **persona numéro 2:****
 
-![Personnel qui s'occupe des logement](https://drive.google.com/open?id=1WOR1GlLdArHlzATygTB7Z7pXybVohEET)
 
 
 ***
