@@ -11,10 +11,10 @@
 
 **Le **persona numéro 1:****
 
-
+[[images/persona1.PNG]]
 
 **Le **persona numéro 2:****
-
+[[images/persona2.PNG]]
 
 
 ***
