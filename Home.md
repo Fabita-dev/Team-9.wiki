@@ -1,4 +1,4 @@
-App name
+# Application pour la gestion des logements universitaires
 
 Team
 
