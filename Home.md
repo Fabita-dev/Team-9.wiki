@@ -6,6 +6,7 @@ Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Description:
 
+### Proposition d'idées
 Idea Proposal
 
 (including the testing of the idea, the persona etc.)
