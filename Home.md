@@ -7,7 +7,9 @@ Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Description
 
-### Idées
+### Idée
+
+[Description de l'idee](https://github.com/Fabita94/Team-9/wiki/Id%C3%A9e)
 
 ### Calendrier
 
