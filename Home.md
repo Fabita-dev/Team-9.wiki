@@ -5,7 +5,7 @@
 Les membres de l'equipe sont : 
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
-### Description:
+### Description
 
 ### Idées
 
