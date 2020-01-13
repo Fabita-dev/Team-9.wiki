@@ -28,17 +28,17 @@ Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Sprint 2
 
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Spring retrospective
+* Sprint planning
+* Scrum
+* Sprint demo - video and apk (or equivalent)
+* Spring retrospective
 
 ### Sprint 3
 
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Spring retrospective
+* Sprint planning
+* Scrum
+* Sprint demo - video and apk (or equivalent)
+* Spring retrospective
 
 ### Final presentation
 
