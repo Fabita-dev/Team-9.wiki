@@ -1,6 +1,6 @@
 # Application pour la gestion des logements universitaires
 
-Team
+### Team
 
 App description
 
