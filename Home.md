@@ -1,10 +1,10 @@
 # Application pour la gestion des logements universitaires
 
 ### Team
-## Les membres:
+### Les membres:
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
-App description
+### Description:
 
 Idea Proposal
 
