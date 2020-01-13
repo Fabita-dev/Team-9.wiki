@@ -6,6 +6,8 @@ Les membres de l'équipe sont :
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Description
+Au sein de l’université de Bambey, les étudiants qui ont codifiés rencontrent des difficultés lorsqu'ils doivent réserver un lit.
+L’application pour la gestion des logements universitaires vise à apporter des solutions à ces difficultés. En effet notre application va permettre d’automatiser la gestion des logements afin de donner aux étudiants la possibilité de faire, en ligne, toutes les démarches nécessaires pour réserver un lit. Elle va aussi alléger le travail des responsables gérant les codifications en leur permettant de s’occuper des réservations et de tout ce qui concerne les logements grâce à notre application mobile et ainsi de gagner plus de temps.
 
 ### Idée
 
