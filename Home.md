@@ -2,14 +2,14 @@
 
 ### Equipe 
 
-Les membres de l'equipe sont : 
+Les membres de l'équipe sont : 
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Description
 
 ### Idée
 
-[Description de l'idee](https://github.com/Fabita94/Team-9/wiki/Id%C3%A9e)
+[Description de l'idée](https://github.com/Fabita94/Team-9/wiki/Id%C3%A9e)
 
 ### Calendrier
 
