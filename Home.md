@@ -18,6 +18,10 @@ Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 [Google Docs du Product Backlog (Team 9)](https://docs.google.com/spreadsheets/d/1yRAyUJeKppQ8OL6BU7v2hjjFXhsWsv7A9DOJUPPopOs/edit#gid=8)
 
 ### Architecture & Design
+Voici le design de notre application "Gestion des logements universitaires"
+[[images/design.jpg]]
+
+Nous utiliserons l'outil **Firebase** pour gérer les authentifications et pour stocker la liste des chambres contenant des lits disponibles.
 
 ### Contenu
 
