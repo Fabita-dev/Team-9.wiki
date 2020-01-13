@@ -1,45 +1,45 @@
 # Application pour la gestion des logements universitaires
 
-### Team
-### Les membres:
+### Equipe 
+
+Les membres de l'equipe sont : 
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
 
 ### Description:
 
-### Proposition d'idées:
-Idea Proposal
+### Idées
 
-(including the testing of the idea, the persona etc.)
+### Calendrier
 
-Calendar
+###  Product Backlog / Cahier des Charges / User Stories
 
-Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)
+### Architecture & Design
 
-Architecture & Design
+### Contenu
 
-Content
-
-Sprint 1
+### Sprint 1
 
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
-Sprint 2
+### Sprint 2
 
 Sprint planning
 Scrum
 Sprint demo - video and apk (or equivalent)
 Spring retrospective
-Sprint 3
+
+### Sprint 3
 
 Sprint planning
 Scrum
 Sprint demo - video and apk (or equivalent)
 Spring retrospective
-Final presentation
 
-Poster
+### Final presentation
 
-Tools
+### Poster
+
+### Tools
