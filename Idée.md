@@ -16,7 +16,3 @@
 **Le **persona numéro 2:****
 
 [[images/persona2.PNG]]
-
-
-**Product Backlog**
-[Google Docs du Product Backlog (Team 9)](https://docs.google.com/spreadsheets/d/1yRAyUJeKppQ8OL6BU7v2hjjFXhsWsv7A9DOJUPPopOs/edit#gid=8)
