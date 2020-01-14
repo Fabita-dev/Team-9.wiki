@@ -20,7 +20,7 @@ _**L’application pour la gestion des logements universitaires**_ vise à appor
 [Google Docs du Product Backlog (Team 9)](https://docs.google.com/spreadsheets/d/1yRAyUJeKppQ8OL6BU7v2hjjFXhsWsv7A9DOJUPPopOs/edit#gid=8)
 
 ### Architecture & Design
-
+[Architecture et Design (Team 9)](https://github.com/Fabita94/Team-9/wiki/Design-et-Architecture)
 
 ### Contenu
 
