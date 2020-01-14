@@ -8,4 +8,4 @@ Voici le design de notre application "Gestion des logements universitaires"
 
 [[images/interface1.jpg]]
 
-Nous utiliserons l'outil **Firebase** pour gérer les authentifications et pour stocker la liste des chambres contenant des lits disponibles.
+Nous utiliserons l'outil **Firebase** pour gérer les authentifications, les messages et pour stocker la liste des chambres contenant des lits disponibles.
