@@ -1,4 +1,4 @@
-**Thème: Application pour la gestion des logements dans les campus**
+**Thème: Application pour la gestion des logements universitaires**
 
 **Problèmes:**
 * les étudiants qui ont codifiés ont des problèmes lorsqu'il s'agit de réserver un lit car ils ne savent pas dans quelles chambres se trouvent les lits disponibles.
