@@ -41,7 +41,7 @@ Sprint 3 - 3 janvier au 10 février
   * sprint goal: us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion)
 * Scrum
 
-En ligne par slack
+    En ligne par slack
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
