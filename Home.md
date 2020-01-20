@@ -16,8 +16,11 @@ _**L’application pour la gestion des logements universitaires**_ vise à appor
 [Description de l'idée](https://github.com/Fabita94/Team-9/wiki/Proposal-Idea)
 
 ### Calendrier
+
 Sprint 1 - 2 janvier au 27 janvier
+
 Sprint 2 - 27 janvier au 3 février
+
 Sprint 3 - 3 janvier au 10 février
 
 ###  Product Backlog / Cahier des Charges / User Stories
