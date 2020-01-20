@@ -23,6 +23,8 @@ Sprint 2 - 27 janvier au 3 février
 
 Sprint 3 - 3 janvier au 10 février
 
+10h/par personne/par semaine
+
 ###  Product Backlog / Cahier des Charges / User Stories
 
 [Google Docs du Product Backlog (Team 9)](https://docs.google.com/spreadsheets/d/1yRAyUJeKppQ8OL6BU7v2hjjFXhsWsv7A9DOJUPPopOs/edit#gid=8)
