@@ -37,6 +37,7 @@ Sprint 3 - 3 janvier au 10 février
 ### Sprint 1
 
 * Sprint planning
+
 *sprint goal: us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion), us12(déconnexion)
 * Scrum
 * Sprint demo - video and apk (or equivalent)
