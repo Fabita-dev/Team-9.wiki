@@ -3,7 +3,7 @@
 ### Equipe 
 
 Les membres de l'équipe sont : 
-Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulah Diallo
+Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulaye Diallo
 
  **Photo de l'équipe 9**
 [[images/photo_equipe9.jpg]]
