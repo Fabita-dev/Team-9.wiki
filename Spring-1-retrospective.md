@@ -12,5 +12,7 @@ Qu'est-ce que l'équipe devrait améliorer?
 
 Qualité et évolution du Product Backlog:
 
-Burn Down
+Burndown chart:
+
+Statistics de GitHub:
 
