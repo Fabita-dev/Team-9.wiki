@@ -43,6 +43,8 @@ Sprint 3 - 3 janvier au 10 février
 
     En ligne par slack
 * Sprint demo - video and apk (or equivalent)
+
+Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 * [Spring retrospective](https://github.com/Fabita94/Team-9/wiki/Spring-1-retrospective)
 
 ### Sprint 2
@@ -57,8 +59,6 @@ Sprint 3 - 3 janvier au 10 février
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
-
-Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 * Spring retrospective
 
 ### Final presentation
