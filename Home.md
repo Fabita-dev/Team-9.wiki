@@ -51,7 +51,7 @@ Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 
 * Sprint planning
 
-* sprint goal: us3 (réserver un lit), us7 (signaler les réparation à faire), us8 (consulter les informations sur un étudiant)
+  * sprint goal: us3 (réserver un lit), us7 (signaler les réparation à faire), us8 (consulter les informations sur un étudiant)
 * Scrum
 
      En ligne par slack
