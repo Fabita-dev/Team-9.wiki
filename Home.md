@@ -50,9 +50,13 @@ Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 ### Sprint 2
 
 * Sprint planning
+
+* sprint goal:
 * Scrum
+
+     En ligne par slack
 * Sprint demo - video and apk (or equivalent)
-* Spring retrospective
+* [https://github.com/Fabita94/Team-9/wiki/Sprint-2-retrospective](Sprint retrospective)
 
 ### Sprint 3
 
