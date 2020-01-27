@@ -18,6 +18,7 @@ La planification initiale que nous avions faite était plus ou moins équilibré
 
 Burndown chart:
 
-[[images/Sprint1.png]]
+[[images/Sprint1.PNG]]
+
 Statistics de GitHub:
 
