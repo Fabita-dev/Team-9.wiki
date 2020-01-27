@@ -20,5 +20,9 @@ Burndown chart:
 
 [[images/Sprint1.PNG]]
 
+serie1: représente les heures prévues pour la semaine du Sprint 1 
+
+serie2: représente les heures effectuées pendant la semaine du Sprint 1 
+
 Statistics de GitHub:
 
