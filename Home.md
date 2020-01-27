@@ -38,7 +38,7 @@ Sprint 3 - 3 janvier au 10 février
 
 * Sprint planning
 
-  * sprint goal: us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion)
+  * sprint goal: us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion), us4 (lister les lits disponibles dans un pavillon donné)
 * Scrum
 
     En ligne par slack
@@ -51,7 +51,7 @@ Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 
 * Sprint planning
 
-* sprint goal:
+* sprint goal: us3 (réserver un lit), us7 (signaler les réparation à faire), us8 (consulter les informations sur un étudiant)
 * Scrum
 
      En ligne par slack
