@@ -5,11 +5,11 @@
 Les membres de l'équipe sont : 
 Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulaye Diallo
 
- **Photo de l'équipe 9**
 [[images/photo_equipe9.jpg]]
+
 ### Description
-Au sein de l’université de Bambey, les étudiants qui ont codifiés rencontrent des difficultés lorsqu'ils doivent réserver un lit.
-_**L’application pour la gestion des logements universitaires**_ vise à apporter des solutions à ces difficultés. En effet notre application va permettre d’automatiser la gestion des logements afin de donner aux étudiants la possibilité de faire, en ligne, toutes les démarches nécessaires pour réserver un lit. Elle va aussi alléger le travail des responsables gérant les codifications en leur permettant de s’occuper des réservations et de tout ce qui concerne les logements grâce à une application mobile et ainsi de gagner plus de temps.
+Au sein de l’université de Bambey, les étudiants qui ont codifié, rencontrent des difficultés lorsqu'ils doivent réserver un lit.
+_**L’application pour la gestion des logements universitaires**_ vise à apporter une solution face à ces difficultés. En effet, elle va permettre d’automatiser la gestion des logements afin de donner aux étudiants la possibilité de faire, en ligne, toutes les démarches nécessaires pour réserver un lit. Elle va aussi alléger le travail des responsables qui gérent les codifications en leur permettant de s’occuper des réservations et de tout ce qui concerne les logements digitalement, et, ainsi, de gagner du temps.
 
 ### Idée
 
@@ -32,9 +32,9 @@ Sprint 3 - 3 janvier au 10 février
 ### Architecture & Design
 [Architecture et Design (Team 9)](https://github.com/Fabita94/Team-9/wiki/Design-et-Architecture)
 
-### Contenu
+### Processus
 
-### Sprint 1
+## Sprint 1
 
 * Sprint planning
 
@@ -49,7 +49,7 @@ Sprint 3 - 3 janvier au 10 février
   Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
 * [Sprint retrospective](https://github.com/Fabita94/Team-9/wiki/Sprint-1-retrospective)
 
-### Sprint 2
+## Sprint 2
 
 * Sprint planning
 
@@ -61,15 +61,15 @@ Sprint 3 - 3 janvier au 10 février
 
 * [Sprint retrospective](https://github.com/Fabita94/Team-9/wiki/Sprint-2-retrospective)
 
-### Sprint 3
+## Sprint 3
 
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
-### Final presentation
+### Présentation
 
 ### Poster
 
-### Tools
+### Outils
