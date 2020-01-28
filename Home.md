@@ -37,15 +37,18 @@ Au sein de l’université de Bambey, les étudiants qui ont codifié, rencontre
 
 * Sprint planning
 
-  * sprint goal: us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion), us4 (lister les lits disponibles dans un pavillon donné)
+* Sprint goal : us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion), us4 (lister les lits disponibles dans un pavillon donné)
+
 * Scrum
 
-    En ligne par slack
+En ligne par slack
+
 * Sprint demo - video and apk (or equivalent)
 
 [apk](https://github.com/Fabita94/LogementUniversitaire)
 
-  Lien video Youtube: https://www.youtube.com/watch?v=eP8lTU5U4fQ
+[Video Youtube](https://www.youtube.com/watch?v=eP8lTU5U4fQ)
+
 * [Sprint retrospective](https://github.com/Fabita94/Team-9/wiki/Sprint-1-retrospective)
 
 ## Sprint 2
