@@ -8,8 +8,7 @@ Fatou Bintou Loucoubar, Adja Codou Seck, Ibrahima Khaliloulaye Diallo
 [[images/photo_equipe9.jpg]]
 
 ### Description
-Au sein de l’université de Bambey, les étudiants qui ont codifié, rencontrent des difficultés lorsqu'ils doivent réserver un lit.
-_**L’application pour la gestion des logements universitaires**_ vise à apporter une solution face à ces difficultés. En effet, elle va permettre d’automatiser la gestion des logements afin de donner aux étudiants la possibilité de faire, en ligne, toutes les démarches nécessaires pour réserver un lit. Elle va aussi alléger le travail des responsables qui gérent les codifications en leur permettant de s’occuper des réservations et de tout ce qui concerne les logements digitalement, et, ainsi, de gagner du temps.
+Au sein de l’université de Bambey, les étudiants qui ont codifié, rencontrent des difficultés lorsqu'ils doivent réserver un lit. L’application pour la gestion des logements universitaires vise à apporter une solution face à ces difficultés. En effet, elle va permettre d’automatiser la gestion des logements afin de donner aux étudiants la possibilité de faire, en ligne, toutes les démarches nécessaires pour réserver un lit. Elle va aussi alléger le travail des responsables qui gérent les codifications en leur permettant de s’occuper des réservations et de tout ce qui concerne les logements digitalement, et, ainsi, de gagner du temps.
 
 ### Idée
 
@@ -17,13 +16,13 @@ _**L’application pour la gestion des logements universitaires**_ vise à appor
 
 ### Calendrier
 
-Sprint 1 - 2 janvier au 27 janvier
+* Sprint 1 - 2 janvier au 27 janvier
 
-Sprint 2 - 27 janvier au 3 février
+* Sprint 2 - 27 janvier au 3 février
 
-Sprint 3 - 3 janvier au 10 février
+* Sprint 3 - 3 janvier au 10 février
 
-10h/par personne/par semaine
+* 10h/par personne/par semaine
 
 ###  Product Backlog / Cahier des Charges / User Stories
 
