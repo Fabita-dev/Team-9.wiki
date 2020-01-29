@@ -1,6 +1,8 @@
-Sprint goal: 1, 2, 11, 12
+Sprint goal: 1, 2, 11, 12, 4
 
-US implantées: 1,2,11,12
+US implantées: 1,2,4,11
+
+US en cour d'implémentation: 12
 
 Nombre de US implantées versus planifiées:
 Toutes les US ont été implantées mais il reste quelques réglages et mises à jour à effectuer pour certaines US.
