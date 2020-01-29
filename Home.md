@@ -37,7 +37,7 @@ Au sein de l’université de Bambey, les étudiants qui ont codifié, rencontre
 
 * Sprint planning
 
-* Sprint goal : us1 (page d'accueil application), us2 (interface étudiant), us13 (consulter album photo des logements), us11(connexion/déconnexion), us4 (lister les lits disponibles dans un pavillon donné)
+* Sprint goal : us1 (page d'accueil application), us2 (interface étudiant), us12 (consulter album photo des logements), us11(connexion/déconnexion), us4 (lister les lits disponibles dans un pavillon donné)
 
 * Scrum
 
