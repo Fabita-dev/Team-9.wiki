@@ -1,4 +1,4 @@
-Sprint goal: 1, 2, 13, 4
+Sprint goal: 1, 2, 11, 12
 
 US implantées: 1,2,11,12
 
