@@ -1,12 +1,14 @@
 Sprint goal :
 
-US implantées :
+US implantées : US3 (Réserver un lit), US7 (Signaler les réparation à faire)
 
 Nombre de US implantées versus planifiées:
 
-US faites:
+US palnifiées: US3 (Réserver un lit), US7 (Signaler les réparation à faire), US8 (Consulter les informations sur un étudiants (role de l'étudiants))
 
-US en progrès:
+US faites: US3, US7
+
+US en progrès: US8
 
 Quels sont les problèmes rencontres par l’équipe ?
 
