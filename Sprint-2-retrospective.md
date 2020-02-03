@@ -18,6 +18,12 @@ Qu'est-ce que l’équipe devrait améliorer ?
 
 Qualité et évolution du Product Backlog
 
+[[images/PBacklog.PNG]]
+
 Burndown chart
 
+[[images/Bdown.PNG]]
+
 Statistics de GitHub
+
+[Ici](https://github.com/Fabita94/Team-9/pulse)
