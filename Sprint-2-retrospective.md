@@ -20,7 +20,7 @@ Qu'est-ce que l’équipe fait bien ?
 L'équipe fait bien tout ce qui est design et codage. On fait aussi beaucoup de recherche pour mettre en place nos différentes US. 
 
 Qu'est-ce que l’équipe devrait améliorer ?
-L'équipe devrait améliorer la capacité de travailler à distance sur le projet. 
+L'équipe devrait améliorer leur capacité de travailler à distance sur le projet. 
 
 Qualité et évolution du Product Backlog
 
