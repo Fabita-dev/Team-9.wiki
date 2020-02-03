@@ -11,6 +11,7 @@ US faites: US3, US7
 US en progrès: US8
 
 Quels sont les problèmes rencontres par l’équipe ?
+
 L'équipe a rencontré d'énormes problèmes avec firebase surtout au niveau de la récupération de certaines données de firebase sous android et de la création de références des chemins où les données sont stockées dans la base de données.
 Le problème de connexion est aussi lié au fait qu'une US est toujours en progression car l'outil firebase requiert de la connexion. 
 On a aussi rencontré des problèmes au niveau de la personnalisation de l'affichage des items de la liste des chambres disponibles pour la US8. ça génère des erreurs.
