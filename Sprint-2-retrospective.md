@@ -2,7 +2,7 @@ Sprint goal :
 
 US implantées :
 
-Nombre de US implantées versus planifiées :
+Nombre de US implantées versus planifiées :+1: 
 
 Quels sont les problèmes rencontres par l’équipe ?
 
