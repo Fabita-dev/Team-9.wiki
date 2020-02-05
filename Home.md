@@ -70,7 +70,7 @@ En ligne par slack
 ## Sprint 3
 
 * Sprint planning
-* Sprint goal : US5 (Valider les réservations), US6 (Payer la mensualité pour un lit), US9 (Fournir des informations aux étudiants), US10 (Consulter les informations sur un étudiants (role du responsable))
+    * Sprint goal : US5 (Valider les réservations), US6 (Payer la mensualité pour un lit), US9 (Fournir des informations aux étudiants), US10 (Consulter les informations sur un étudiants (role du responsable))
 * Scrum
 
         En ligne par slack
