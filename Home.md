@@ -72,7 +72,7 @@ En ligne par slack
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
-* Spring retrospective
+* [Sprint retrospective ](https://github.com/Fabita94/Team-9/wiki/Sprint-3-retrospective)
 
 ### Présentation
 
