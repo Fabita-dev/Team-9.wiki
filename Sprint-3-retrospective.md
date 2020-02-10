@@ -1,20 +1,23 @@
-Sprint goal :
+Sprint goal : US5, US6, US9, US10
 
-US implantées :
+US implantées : Toutes les US ont été implémentées.
 
-Nombre de US implantées versus planifiées:
+Nombre de US implantées versus planifiées: 4/4 
 
-US palnifiées:
+US planifiées: US5, US6, US9, US10
 
-US faites: 
+US faites: US5, US6, US9, US10
 
-US en progrès:
+US en progrès: néant
 
 Quels sont les problèmes rencontres par l’équipe ?
 
-Qu'est-ce que l’équipe fait bien ?
+Nous avons rencontré d'énormes problèmes sur l'implémentation des certaines US. Firebase nous a aussi causé des soucis car ça demande une connexion très stable et nous ne l'avions pas parfois. Ce qui nous faisait perdre trop de temps.  
 
+Qu'est-ce que l’équipe fait bien ?
+Design et codage. 
 Qu'est-ce que l’équipe devrait améliorer ?
+Le travail à distance.
 
 Qualité et évolution du Product Backlog
 
