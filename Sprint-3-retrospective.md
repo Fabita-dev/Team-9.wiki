@@ -21,6 +21,8 @@ Le travail à distance.
 
 Qualité et évolution du Product Backlog
 
+[[images/backlog.PNG]]
+
 Burndown chart
 
 [[images/Bdown.PNG]]
