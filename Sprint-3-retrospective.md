@@ -23,6 +23,8 @@ Qualité et évolution du Product Backlog
 
 Burndown chart
 
+[[images/Bdown.PNG]]
+
 Statistics de GitHub
 
 [Ici](https://github.com/Fabita94/Team-9/pulse)
