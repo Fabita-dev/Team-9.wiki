@@ -75,6 +75,8 @@ En ligne par slack
 
         En ligne par slack
 * Sprint demo - video and apk (or equivalent)
+
+[apk](https://github.com/Fabita94/LogementUniversitaire)
 * [Sprint retrospective ](https://github.com/Fabita94/Team-9/wiki/Sprint-3-retrospective)
 
 ### Présentation
