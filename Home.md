@@ -85,7 +85,7 @@ En ligne par slack
 [Apk Final](https://github.com/Fabita94/LogementUniversitaire)
 
 [Vidéo Final](https://www.youtube.com/watch?v=AyNZlYSvZgk)
-### Présentation
+### [Présentation](https://docs.google.com/presentation/d/1pqJz6lKNvQ_Fd_MdSwVaVoCq-cUpp3CWZ2Fk1ntmByg/edit?userstoinvite=dialloibrahimakhaliloulaye%40gmail.com&ts=5e45af64&actionButton=1#slide=id.g6f02051a19_1_16)
 
 ### Poster
 
